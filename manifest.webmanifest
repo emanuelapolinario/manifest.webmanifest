@@ -1,0 +1,18 @@
+{
+  "name": "Meus Gastos",
+  "short_name": "Gastos",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0b14",
+  "theme_color": "#0b0b14",
+  "description": "Controle de gastos com cartões, pessoas, parcelas e fatura por pessoa. Offline + backup criptografado.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20192%20192%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%236d7cff%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%232a5bd7%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%27192%27%20height%3D%27192%27%20rx%3D%2736%27%20fill%3D%27url(%23g)%27/%3E%3Cpath%20d%3D%27M54%2064h84v16H54zM54%2090h84v16H54zM54%20116h56v16H54z%27%20fill%3D%27white%27%20opacity%3D%270.95%27/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
